@@ -15,7 +15,7 @@ DEBUG = os.environ.get("DJANGO_DEBUG", "true").lower() in ("1", "true", "yes")
 ALLOWED_HOSTS = [
     "localhost",
     "127.0.0.1",
-    ".railway.app",
+    "https://team-task-manager-production-58ea.up.railway.app",
 ]
 
 INSTALLED_APPS = [
